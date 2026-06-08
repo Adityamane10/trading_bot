@@ -1,0 +1,10 @@
+2026-06-08 20:11:46 | INFO     | trading_bot | Log file: E:\aditya\trading_bot\logs\trading_20260608_201146.log
+2026-06-08 20:11:46 | INFO     | trading_bot | ====================================================
+2026-06-08 20:11:46 | INFO     | trading_bot |   TRADING BOT STARTED
+2026-06-08 20:11:46 | INFO     | trading_bot | ====================================================
+2026-06-08 20:11:46 | INFO     | trading_bot | REQUEST  GET /fapi/v1/ping params={}
+2026-06-08 20:11:47 | INFO     | trading_bot | RESPONSE GET /fapi/v1/ping status=200 body={}
+2026-06-08 20:11:47 | INFO     | trading_bot | Placing BUY LIMIT order: 0.001 BTCUSDT @ 10000.0
+2026-06-08 20:11:47 | INFO     | trading_bot | REQUEST  POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '10000.0', 'timeInForce': 'GTC', 'timestamp': 1780929707306, 'signature': 'c6826af1acf967714dc590fc90acc644a4b8decd6493c76ca392e6599cf4f426'}
+2026-06-08 20:11:47 | INFO     | trading_bot | RESPONSE POST /fapi/v1/order status=400 body={"code":-4164,"msg":"Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+2026-06-08 20:11:47 | ERROR    | trading_bot | API error: Order's notional must be no smaller than 50 (unless you choose reduce only).

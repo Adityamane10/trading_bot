@@ -1,0 +1,9 @@
+{
+  "api_key": "PACseXPIvFSbvxT7G3RYXvGsD6KPjnKR1vuS2d4PieJLHDeN9VYeSfRpGxEhcZp0",
+  "api_secret": "wBIpgsiDffFqlbHv5dOpLgCOv4b1XIpOld6ACwXLx8r5kFRGVsSyGKp6mfTcsEbV",
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "quantity": "0.001",
+  "stop_price": ""
+}

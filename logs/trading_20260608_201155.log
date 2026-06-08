@@ -1,0 +1,10 @@
+2026-06-08 20:11:55 | INFO     | trading_bot | Log file: E:\aditya\trading_bot\logs\trading_20260608_201155.log
+2026-06-08 20:11:55 | INFO     | trading_bot | ====================================================
+2026-06-08 20:11:55 | INFO     | trading_bot |   TRADING BOT STARTED
+2026-06-08 20:11:55 | INFO     | trading_bot | ====================================================
+2026-06-08 20:11:55 | INFO     | trading_bot | REQUEST  GET /fapi/v1/ping params={}
+2026-06-08 20:11:56 | INFO     | trading_bot | RESPONSE GET /fapi/v1/ping status=200 body={}
+2026-06-08 20:11:56 | INFO     | trading_bot | Placing SELL LIMIT order: 0.001 BTCUSDT @ 200000.0
+2026-06-08 20:11:56 | INFO     | trading_bot | REQUEST  POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '200000.0', 'timeInForce': 'GTC', 'timestamp': 1780929716934, 'signature': 'a0d3ef514e7dc6e0748e7044834eed27fca90a80090b2106c1f121613da79942'}
+2026-06-08 20:11:57 | INFO     | trading_bot | RESPONSE POST /fapi/v1/order status=200 body={"orderId":14504348703,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"0k03JAEOgyhl3G8THdG2fc","price":"200000.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780929717486}
+2026-06-08 20:11:57 | INFO     | trading_bot | Order 14504348703 placed successfully (status=NEW).

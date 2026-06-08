@@ -1,0 +1,10 @@
+2026-06-08 21:27:22 | INFO     | trading_bot | Log file: E:\aditya\trading_bot\logs\trading_20260608_212722.log
+2026-06-08 21:27:22 | INFO     | trading_bot | ====================================================
+2026-06-08 21:27:22 | INFO     | trading_bot |   TRADING BOT STARTED
+2026-06-08 21:27:22 | INFO     | trading_bot | ====================================================
+2026-06-08 21:27:22 | INFO     | trading_bot | REQUEST  GET /fapi/v1/ping params={}
+2026-06-08 21:27:24 | INFO     | trading_bot | RESPONSE GET /fapi/v1/ping status=200 body={}
+2026-06-08 21:27:24 | INFO     | trading_bot | Placing BUY STOP order: 1.0 BTCUSDT @ 0.5 (stop: 0.7)
+2026-06-08 21:27:24 | INFO     | trading_bot | REQUEST  POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': '1.0', 'stopPrice': '0.7', 'price': '0.5', 'timeInForce': 'GTC', 'timestamp': 1780934244164, 'signature': '342d86dd34a9b66dd16b042e2fbda11ff719f79166eddf6cbcccd7466df79231'}
+2026-06-08 21:27:24 | INFO     | trading_bot | RESPONSE POST /fapi/v1/order status=400 body={"code":-4120,"msg":"Order type not supported for this endpoint. Please use the Algo Order API endpoints instead."}
+2026-06-08 21:27:24 | ERROR    | trading_bot | API error: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
